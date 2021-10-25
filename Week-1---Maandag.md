@@ -8,9 +8,9 @@ De opdracht houdt in dat we een programma schrijven die een gegeven dataset ontl
 
 ## leerdoelen
 
-De leerdoelen hiervan zullen zijn om de data:
-- op te schonen
-- transformeren
+De leerdoelen hiervan zullen zijn om:
+- data op te schonen
+- data transformeren
 - functionele programeer patterns
 
 ## wat gedaan vandaag
