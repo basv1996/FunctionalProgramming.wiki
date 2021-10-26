@@ -13,3 +13,5 @@ Na de opfris cursus zijn de support groepen bij elkaar gaan zitten. Hier hebben 
 - push  
 - sort()
 
+Na veel gestoeid te hebben met code heb ik het voor elkaar gekregen om de spaties en streepjes weg te halen uit de dataset antwoorden.
+
