@@ -11,3 +11,6 @@
 * [Woensdag](https://google.com)  
 * [Donderdag)](https://google.com)   
 * [Vrijdag](https://google.com) 
+
+## Extra Informatie
+* [Functioneel programmeren](https://github.com/basv1996/FunctionalProgramming/wiki/Functioneel-programmeren)
