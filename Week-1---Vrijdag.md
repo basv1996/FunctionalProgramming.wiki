@@ -11,4 +11,5 @@ Na de live demonstratie ben ik aan de gang gegaan met m'n code. Ik heb na veel s
 
 ## Stand up meeting
 
+Randy heeft zijn data op de page weten te krijgen. Davey heeft een functie geschreven die loopt door de set heen en kijkt of die is geupdate.
 
