@@ -1,11 +1,12 @@
-## Logboek week 1
+## Logboek 
+### Week 1
 * [Maandag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Maandag) 
 * [Dinsdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Dinsdag)
 * [Woensdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Woensdag)  
 * [Donderdag)](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Donderdag)  
 * [Vrijdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Vrijdag)   
 
-### Logboek week 2
+### Week 2
 * [Maandag](https://google.com) 
 * [Dinsdag](https://google.com)
 * [Woensdag](https://google.com)  
