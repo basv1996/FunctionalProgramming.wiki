@@ -19,6 +19,6 @@ In een JavaScript interface biedt de `fetch` toegang tot manipulatie van de HTTP
 Na de college van Joost heb ik onderzoek gedaan naar de Fetch, XML Http Request, Async en promises. Hier heb ik veel informatie over ingewonnen en geprobeerd dit te v ertalen naar m'n eigen woorden toe.
 
 ## stand-up
-
+We hebben allemaal geprobeerd op een nieuwe methode de data in te laden. Doormiddel van de methodes die Joost ons heeft uitgelegd in de ochtend.
 
 
