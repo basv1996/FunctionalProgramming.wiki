@@ -9,7 +9,7 @@
 ### Week 2
 * [Maandag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-2---Maandag) 
 * [Dinsdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-2---Dinsdag)
-* [Woensdag](https://google.com)  
+* [Woensdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-2---Woensdag)  
 * [Donderdag)](https://google.com)   
 * [Vrijdag](https://google.com) 
 
