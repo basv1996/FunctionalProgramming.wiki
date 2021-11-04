@@ -17,3 +17,4 @@
 * [Functioneel programmeren](https://github.com/basv1996/FunctionalProgramming/wiki/Functioneel-programmeren)
 * [Opschonen van de enquete data](https://github.com/basv1996/FunctionalProgramming/wiki/Opschonen-van-de-enquete-data)
 * [Rubric](https://github.com/basv1996/FunctionalProgramming/wiki/Rubric-Functional-Programming-21-22)
+* [Debuggen en refacteren](https://github.com/basv1996/FunctionalProgramming/wiki/Debuggen-en-Refactoren)
